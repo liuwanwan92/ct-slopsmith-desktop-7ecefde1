@@ -1,0 +1,17 @@
+{
+    "id": "audio_engine",
+    "name": "Audio Engine",
+    "version": "0.3.1",
+    "description": "Native audio I/O, VST hosting, amp modeling, and pitch detection",
+    "bundled": true,
+    "nav": {
+        "label": "Audio",
+        "screen": "audio-engine",
+        "icon": "🎸"
+    },
+    "screen": "screen.html",
+    "script": "screen.js",
+    "settings": {
+        "html": "settings.html"
+    }
+}
